@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949845109826",
+    "project_id": "elearnapp-e207a",
+    "storage_bucket": "elearnapp-e207a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949845109826:android:6e11d81dfd6941e81911db",
+        "android_client_info": {
+          "package_name": "com.example.elearnapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3zbQ2psK0rjIoD1OflYlaRR4SO2DFIOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
